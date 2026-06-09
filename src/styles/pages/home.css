@@ -1,0 +1,163 @@
+.home-content {
+  width: min(1260px, calc(100% - 48px));
+  margin: 0 auto;
+  padding-top: 48px;
+}
+
+.balance-overview {
+  display: grid;
+  grid-template-columns: minmax(470px, 3fr) minmax(340px, 2fr);
+  gap: 52px;
+}
+
+.primary-account {
+  display: grid;
+  min-height: 198px;
+  grid-template-columns: 49% 51%;
+  border-radius: 6px;
+  color: #fff;
+  background: var(--portal-red);
+}
+
+.identity,
+.total-balance {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 29px 27px;
+}
+
+.identity::after {
+  position: absolute;
+  inset: 27px 0 27px auto;
+  width: 2px;
+  content: '';
+  background: rgb(255 255 255 / 82%);
+}
+
+.identity strong {
+  font-size: 34px;
+  font-weight: 500;
+}
+
+.identity span {
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.total-balance h1 {
+  font-size: 20px;
+}
+
+.total-balance > strong {
+  margin-top: auto;
+  font-size: 24px;
+}
+
+.total-balance small {
+  align-self: flex-end;
+  font-size: 11px;
+}
+
+.visibility-button {
+  position: absolute;
+  top: 15px;
+  right: 18px;
+  color: #fff;
+}
+
+.currency-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+
+.currency-card {
+  display: grid;
+  min-height: 94px;
+  align-content: space-between;
+  padding: 14px;
+  border-radius: 6px;
+  color: #fff;
+  background: #5d5e60;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 36px;
+  margin-top: 89px;
+}
+
+.service-tile {
+  display: flex;
+  min-height: 173px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border: 1px solid #242429;
+  border-radius: 7px;
+  color: var(--portal-gray);
+  background: rgb(255 255 255 / 40%);
+}
+
+.service-tile img {
+  width: 46px;
+  height: 46px;
+  margin-bottom: 8px;
+  object-fit: contain;
+}
+
+.service-tile strong {
+  font-size: 25px;
+  font-weight: 500;
+}
+
+@media (width <= 1100px) {
+  .balance-overview {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .service-grid {
+    gap: 18px;
+  }
+}
+
+@media (width <= 760px) {
+  .home-content {
+    width: min(100% - 28px, 560px);
+    padding-top: 20px;
+  }
+
+  .primary-account {
+    grid-template-columns: 1fr;
+  }
+
+  .identity::after {
+    inset: auto 20px 0;
+    width: auto;
+    height: 1px;
+  }
+
+  .service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 34px;
+  }
+
+  .service-tile {
+    min-height: 136px;
+  }
+
+  .service-tile img {
+    width: 36px;
+    height: 36px;
+  }
+
+  .service-tile strong {
+    font-size: 20px;
+  }
+}

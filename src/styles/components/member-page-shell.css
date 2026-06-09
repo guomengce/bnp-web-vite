@@ -1,0 +1,23 @@
+.member-breadcrumb {
+  display: flex;
+  height: 56px;
+  align-items: center;
+  gap: 10px;
+  padding: 0 20px;
+  color: var(--portal-red);
+  font-size: 18px;
+}
+
+.member-breadcrumb svg {
+  width: 14px;
+  height: 14px;
+  color: #a2a2a5;
+}
+
+@media (width <= 760px) {
+  .member-breadcrumb {
+    height: 44px;
+    padding-inline: 14px;
+    font-size: 15px;
+  }
+}

@@ -1,0 +1,84 @@
+@import url('./tokens.css');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  color: #34343b;
+  background: #fff;
+  font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', 'PingFang SC', sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+button,
+input,
+select {
+  border: 0;
+  font: inherit;
+}
+
+button {
+  background: transparent;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#app,
+.app-shell {
+  min-height: 100vh;
+}
+
+.portal-page {
+  --portal-red: #9d272b;
+  --portal-red-dark: #871e22;
+  --portal-gray: #5d5e60;
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  overflow: hidden;
+  color: #3d3d43;
+  background: #fff;
+}
+
+.portal-page * {
+  letter-spacing: 0;
+}
+
+.portal-surface {
+  position: relative;
+  flex: 1 1 auto;
+  padding-top: 145px;
+  background: #fff url('../assets/logo-bg.png') center top / cover no-repeat;
+}
+
+.portal-footer {
+  margin: 64px 0 30px;
+  color: var(--portal-red);
+  font-size: 25px;
+  font-weight: 700;
+  text-align: center;
+}
+
+@media (width <= 760px) {
+  .portal-footer {
+    margin: 38px 8px 24px;
+    font-size: 15px;
+  }
+}

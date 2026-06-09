@@ -1,0 +1,103 @@
+.settings-page {
+  display: grid;
+  width: min(1410px, calc(100% - 48px));
+  min-height: 500px;
+  grid-template-columns: 240px 1fr;
+  margin: 10px auto 0;
+  border: 1px solid #dcdfe5;
+  background: rgb(255 255 255 / 84%);
+}
+
+.settings-nav {
+  display: grid;
+  align-content: start;
+  background: #f5f6f7;
+}
+
+.settings-nav button {
+  display: grid;
+  gap: 4px;
+  min-height: 82px;
+  align-content: center;
+  color: #5e6066;
+}
+
+.settings-nav button.is-active {
+  color: #d72f35;
+  background: #fff;
+}
+
+.settings-nav strong {
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.settings-nav span {
+  color: #80828b;
+}
+
+.settings-detail {
+  width: min(760px, calc(100% - 70px));
+  height: 136px;
+  margin: 42px auto;
+  overflow: hidden;
+  border-radius: 11px;
+  background: #fff;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 12%);
+}
+
+.settings-detail header {
+  display: flex;
+  height: 64px;
+  align-items: center;
+  gap: 12px;
+  padding: 0 28px;
+  background: #f5f6f7;
+}
+
+.settings-detail header svg {
+  width: 20px;
+  color: #4285ef;
+}
+
+.settings-detail h1 {
+  font-size: 17px;
+}
+
+.settings-detail p {
+  padding: 22px;
+  color: var(--portal-red);
+  font-size: 18px;
+  text-align: center;
+}
+
+@media (width <= 700px) {
+  .settings-page {
+    width: calc(100% - 28px);
+    min-height: 0;
+    grid-template-columns: 1fr;
+  }
+
+  .settings-nav {
+    display: flex;
+    overflow-x: auto;
+  }
+
+  .settings-nav button {
+    min-width: 122px;
+    min-height: 62px;
+  }
+
+  .settings-nav strong {
+    font-size: 14px;
+  }
+
+  .settings-nav span {
+    font-size: 12px;
+  }
+
+  .settings-detail {
+    width: calc(100% - 24px);
+    margin: 18px auto;
+  }
+}

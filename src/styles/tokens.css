@@ -1,0 +1,304 @@
+/* ============================================
+   Design Tokens - 设计令牌系统
+   主题色: #991e23
+   ============================================ */
+
+/* ------------------------------
+   颜色系统 (Color System)
+   ------------------------------ */
+
+:root {
+  /* === Element Plus 主题色变量 === */
+  --el-color-primary: #991e23;
+  --el-color-primary-light-1: #e8b4b8;
+  --el-color-primary-light-2: #eec8cb;
+  --el-color-primary-light-3: #f1afb5;
+  --el-color-primary-light-4: #f5cfd3;
+  --el-color-primary-light-5: #f8d1d5;
+  --el-color-primary-dark-1: #851a20;
+  --el-color-primary-dark-2: #7a181e;
+  
+  /* === 主题色 (Primary) === */
+  --color-primary: #991e23;
+  --color-primary-50: #fdf2f3;
+  --color-primary-100: #fce7e9;
+  --color-primary-200: #f8d1d5;
+  --color-primary-300: #f1afb5;
+  --color-primary-400: #e6808a;
+  --color-primary-500: #d44f5a;
+  --color-primary-600: #991e23;
+  --color-primary-700: #7a181e;
+  --color-primary-800: #5f1419;
+  --color-primary-900: #4d1115;
+  --color-primary-950: #2a080a;
+
+  /* === 中性色 (Neutral) === */
+  --color-neutral-50: #fafbfc;
+  --color-neutral-100: #f4f6f8;
+  --color-neutral-200: #eef2f5;
+  --color-neutral-300: #e3e9ee;
+  --color-neutral-400: #d8e0e7;
+  --color-neutral-500: #bfccd7;
+  --color-neutral-600: #8a9ba8;
+  --color-neutral-700: #64717f;
+  --color-neutral-800: #3d4852;
+  --color-neutral-900: #17212b;
+  --color-neutral-950: #0d131a;
+
+  /* === 语义色 (Semantic) === */
+  --color-success: #0d766e;
+  --color-success-light: #d1fae5;
+  --color-warning: #9a6700;
+  --color-warning-light: #fef3c7;
+  --color-error: #b42318;
+  --color-error-light: #fee2e2;
+  --color-info: #1d4f91;
+  --color-info-light: #dbeafe;
+
+  /* === 背景色 (Background) === */
+  --color-background: #eef2f5;
+  --color-background-soft: #e3e9ee;
+  --color-surface: #fbfcfd;
+  --color-surface-strong: #ffffff;
+  --color-surface-muted: #f4f7f9;
+
+  /* === 文字色 (Text) === */
+  --color-text: #17212b;
+  --color-text-muted: #64717f;
+  --color-text-subtle: #8a9ba8;
+
+  /* === 边框色 (Border) === */
+  --color-border: #d8e0e7;
+  --color-border-strong: #bfccd7;
+  --color-border-subtle: #eef2f5;
+}
+
+/* ------------------------------
+   字体系统 (Typography)
+   ------------------------------ */
+
+:root {
+  /* === 字体族 (Font Family) === */
+  --font-sans: 'Microsoft YaHei', 'PingFang SC', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Cascadia Code', 'Source Code Pro', Consolas, monospace;
+
+  /* === 字体大小 (Font Size) === */
+  --font-size-xs: 10px;
+  --font-size-sm: 12px;
+  --font-size-base: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 24px;
+  --font-size-3xl: 30px;
+  --font-size-4xl: 36px;
+  --font-size-5xl: 48px;
+
+  /* === 字体重量 (Font Weight) === */
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  /* === 行高 (Line Height) === */
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+  --line-height-loose: 2;
+
+  /* === 字母间距 (Letter Spacing) === */
+  --letter-spacing-tight: -0.02em;
+  --letter-spacing-normal: 0;
+  --letter-spacing-wide: 0.05em;
+  --letter-spacing-wider: 0.1em;
+}
+
+/* ------------------------------
+   间距系统 (Spacing)
+   ------------------------------ */
+
+:root {
+  /* === 基础间距 (Base Spacing) === */
+  --spacing-1: 2px;
+  --spacing-2: 4px;
+  --spacing-3: 6px;
+  --spacing-4: 8px;
+  --spacing-5: 10px;
+  --spacing-6: 12px;
+  --spacing-7: 14px;
+  --spacing-8: 16px;
+  --spacing-9: 18px;
+  --spacing-10: 20px;
+  --spacing-11: 22px;
+  --spacing-12: 24px;
+  --spacing-13: 26px;
+  --spacing-14: 28px;
+  --spacing-16: 32px;
+  --spacing-20: 40px;
+  --spacing-24: 48px;
+  --spacing-28: 56px;
+  --spacing-32: 64px;
+
+  /* === 布局间距 (Layout Spacing) === */
+  --spacing-section: 24px;
+  --spacing-card: 16px;
+  --spacing-element: 8px;
+  --spacing-content: 16px;
+}
+
+/* ------------------------------
+   圆角系统 (Radius)
+   ------------------------------ */
+
+:root {
+  --radius-none: 0;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-full: 9999px;
+}
+
+/* ------------------------------
+   阴影系统 (Shadow)
+   ------------------------------ */
+
+:root {
+  --shadow-none: none;
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.08), 0 2px 4px -2px rgb(0 0 0 / 0.05);
+  --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.08), 0 4px 6px -4px rgb(0 0 0 / 0.05);
+  --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.08), 0 8px 10px -6px rgb(0 0 0 / 0.05);
+  --shadow-2xl: 0 25px 50px -12px rgb(0 0 0 / 0.15);
+  --shadow-card: 0 14px 30px rgb(15 36 55 / 8%);
+}
+
+/* ------------------------------
+   层级系统 (Z-Index)
+   ------------------------------ */
+
+:root {
+  --z-index-auto: auto;
+  --z-index-base: 1;
+  --z-index-dropdown: 100;
+  --z-index-sticky: 200;
+  --z-index-overlay: 300;
+  --z-index-modal: 400;
+  --z-index-toast: 500;
+  --z-index-tooltip: 600;
+}
+
+/* ------------------------------
+   断点系统 (Breakpoints)
+   ------------------------------ */
+
+:root {
+  /* === 断点值 (Breakpoint Values) === */
+  --breakpoint-xs: 320px;
+  --breakpoint-sm: 480px;
+  --breakpoint-md: 640px;
+  --breakpoint-lg: 900px;
+  --breakpoint-xl: 1120px;
+  --breakpoint-2xl: 1280px;
+
+  /* === 容器宽度 (Container Width) === */
+  --container-sm: 480px;
+  --container-md: 640px;
+  --container-lg: 900px;
+  --container-xl: 1120px;
+  --container-2xl: 1280px;
+}
+
+/* ------------------------------
+   过渡动画 (Transition)
+   ------------------------------ */
+
+:root {
+  --transition-fast: 150ms;
+  --transition-normal: 250ms;
+  --transition-slow: 350ms;
+  --transition-ease: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ------------------------------
+   尺寸系统 (Sizing)
+   ------------------------------ */
+
+:root {
+  /* === 高度 (Height) === */
+  --height-xs: 24px;
+  --height-sm: 32px;
+  --height-md: 40px;
+  --height-lg: 48px;
+  --height-xl: 56px;
+
+  /* === 宽度 (Width) === */
+  --width-xs: 24px;
+  --width-sm: 32px;
+  --width-md: 40px;
+  --width-lg: 48px;
+  --width-xl: 56px;
+
+  /* === 侧边栏 (Sidebar) === */
+  --sidebar-width: 248px;
+  --sidebar-width-collapsed: 64px;
+
+  /* === 顶部栏 (Topbar) === */
+  --topbar-height: 68px;
+
+  /* === 边框宽度 (Border Width) === */
+  --border-width-1: 1px;
+  --border-width-2: 2px;
+  --border-width-4: 4px;
+}
+
+/* ------------------------------
+   深色主题 (Dark Theme)
+   ------------------------------ */
+
+:root[data-theme='dark'] {
+  /* === 背景色 === */
+  --color-background: #101820;
+  --color-background-soft: #15202a;
+  --color-surface: #182431;
+  --color-surface-strong: #1d2b39;
+  --color-surface-muted: #14202b;
+
+  /* === 文字色 === */
+  --color-text: #eef4f8;
+  --color-text-muted: #9cacba;
+  --color-text-subtle: #64717f;
+
+  /* === 边框色 === */
+  --color-border: #2c3a47;
+  --color-border-strong: #40505d;
+  --color-border-subtle: #1d2b39;
+
+  /* === 语义色 === */
+  --color-success-light: #065f56;
+  --color-warning-light: #7a5200;
+  --color-error-light: #991c1c;
+  --color-info-light: #1e40af;
+
+  /* === 阴影 === */
+  --shadow-card: 0 18px 40px rgb(0 0 0 / 26%);
+}
+
+/* ------------------------------
+   基础样式覆盖
+   ------------------------------ */
+
+:root {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-normal);
+  line-height: var(--line-height-normal);
+  color: var(--color-text);
+  background-color: var(--color-background);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

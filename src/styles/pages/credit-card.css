@@ -1,0 +1,50 @@
+.credit-card-page h1 {
+  height: 59px;
+  padding-top: 12px;
+  color: #fff;
+  background: var(--portal-red);
+  font-size: 27px;
+  text-align: center;
+}
+
+.credit-card-contact {
+  display: flex;
+  min-height: 392px;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  border-bottom: 1px solid #a7a7a7;
+  background: rgb(255 255 255 / 82%);
+  color: var(--portal-red);
+}
+
+.credit-card-contact p {
+  font-size: 26px;
+}
+
+.credit-card-contact svg {
+  width: 43px;
+  height: 43px;
+  color: #36a25a;
+}
+
+@media (width <= 600px) {
+  .credit-card-page h1 {
+    height: 48px;
+    font-size: 21px;
+  }
+
+  .credit-card-contact {
+    min-height: 260px;
+    gap: 12px;
+  }
+
+  .credit-card-contact p {
+    font-size: 18px;
+  }
+
+  .credit-card-contact svg {
+    width: 32px;
+    height: 32px;
+  }
+}

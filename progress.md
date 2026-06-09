@@ -1,0 +1,34 @@
+# Progress
+
+- Inspected root files, `package.json`, and `src` tree.
+- Created planning files for this multi-step project setup.
+- Initial unpinned install completed but selected versions with unsupported engine ranges for current Node.
+- Pinned lint/format/commit tooling to versions compatible with Node 20.13.1.
+- Added scripts and configuration files for ESLint, Prettier, Stylelint, lint-staged, commitlint, Husky, and EditorConfig.
+- Ran automatic lint/style/format fixes to normalize scaffold code.
+- Verified `npm run lint`, `npm run stylelint`, `npm run format:check`, `npm run build`, and a sample `commitlint` message.
+- Initialized Git and ran `npm run prepare`; `core.hooksPath` is `.husky/_`.
+- Started adding project conventions for aliases, env files, build modes, type checking, and CI.
+- Added `@` path alias in Vite and TypeScript config.
+- Added typed Vite environment declarations, env files for development/test/production, README documentation, and GitHub Actions CI workflow.
+- Verified default, test, and production build modes.
+- Renamed the test environment convention from `staging` to `test`.
+- Added the baseline source directory architecture, alias map, module boundary documentation, and initial service/config/type placeholders.
+- Added a minimal runnable shell with login, main layout, lightweight routing, request layer, global state, and theme state.
+- Removed the obsolete admin pages and layout while retaining login as the rebuild baseline.
+- Started the public portal implementation: inspected the supplied designs, current router/session code, assets, and styling baseline.
+- Added `BrandMark` and `PortalHeader` shared components for the logo, watermark, and account actions.
+- Rebuilt the login page and added the authenticated home page with balance visibility and logout behavior.
+- Replaced the admin styling with responsive BNP portal styling for desktop and narrow screens.
+- Discovered and reviewed supplied brand assets; switching the interim CSS logo/watermark to the authored PNG assets.
+- Wired `logo-bg.png`, `logo.png`, and `logo1.png` into the two portal states and started the Vite development preview.
+- Moved the supplied background texture onto a `portal-surface` below the header so it fills only each page's content area.
+- Connected all six home service tiles to authenticated routes and added a shared responsive module page with route-specific content.
+- Replaced generic service icons on the home and module views with the supplied `src/assets/imgs` image assets.
+- Verified `npm run build`: the login, home, six module routes, logos, background, and six module icon assets compile into production output.
+- Re-ran Stylelint: portal styling is clean; outstanding errors remain in retained legacy `tokens.css` and `DataTable.vue`.
+- Split portal CSS by ownership: global foundation, component styles for header/shell, and one stylesheet per route page.
+- Added `MemberPageShell` with shared authenticated header, branded background surface, breadcrumb, and logout flow.
+- Replaced the generic bodies with dedicated asset, services, credit card, records, and settings implementations based on supplied references.
+- Fixed standalone CSS loading by importing each page/component stylesheet through `@/styles/...`; the previous external `<style src>` resolution error is removed.
+- Verified `npm run build` after the dedicated-page implementation and verified new global/component/page CSS files with scoped Stylelint execution.

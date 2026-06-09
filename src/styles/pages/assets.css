@@ -1,0 +1,185 @@
+.assets-page {
+  width: min(1436px, calc(100% - 42px));
+  margin: 0 auto;
+}
+
+.assets-balance {
+  display: grid;
+  grid-template-columns: minmax(300px, 46%) 1fr;
+  gap: 42px;
+  padding: 49px 50px 63px;
+  border-radius: 28px;
+  color: #fff;
+  background: var(--portal-red);
+}
+
+.assets-total {
+  position: relative;
+}
+
+.assets-total h1 {
+  display: grid;
+  gap: 2px;
+  font-size: 22px;
+}
+
+.assets-total h1 span {
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.assets-total button {
+  position: absolute;
+  top: 45px;
+  left: 235px;
+  color: #fff;
+}
+
+.assets-total button svg {
+  width: 18px;
+}
+
+.assets-total > strong {
+  display: block;
+  margin-top: 36px;
+  font-size: 48px;
+  font-weight: 500;
+}
+
+.assets-currencies {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.assets-currencies div {
+  display: flex;
+  height: 70px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 22px;
+  border-radius: 7px;
+  color: #000;
+  background: #fff;
+  font-size: 20px;
+}
+
+.asset-detail-layout {
+  display: grid;
+  grid-template-columns: 202px 1fr;
+  gap: min(11vw, 160px);
+  margin-top: 21px;
+}
+
+.asset-actions {
+  display: grid;
+  gap: 16px;
+  align-content: start;
+  padding-top: 9px;
+}
+
+.asset-actions button {
+  height: 61px;
+  border-radius: 0 36px 0 7px;
+  color: #fff;
+  background: #858688;
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.rate-card {
+  max-width: 1070px;
+  padding: 17px 20px 29px;
+  border: 2px solid #5c5d5f;
+  border-radius: 30px;
+  background: rgb(255 255 255 / 34%);
+}
+
+.rate-card h2 {
+  margin-bottom: 24px;
+  color: var(--portal-red);
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.rate-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 17px;
+}
+
+.rate-column {
+  background: #d8d9da;
+}
+
+.rate-column > strong {
+  display: block;
+  height: 38px;
+  border-bottom: 1px solid #acadae;
+  text-align: center;
+}
+
+.rate-column p {
+  display: grid;
+  height: 135px;
+  grid-template-columns: 60% 40%;
+}
+
+.rate-column p span {
+  padding: 12px;
+  border-right: 1px solid #acadae;
+}
+
+.rate-note {
+  margin-top: 22px;
+  color: #858688;
+}
+
+@media (width <= 900px) {
+  .assets-balance,
+  .asset-detail-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .asset-actions {
+    display: flex;
+    overflow-x: auto;
+  }
+
+  .asset-actions button {
+    min-width: 145px;
+  }
+}
+
+@media (width <= 600px) {
+  .assets-page {
+    width: calc(100% - 28px);
+  }
+
+  .assets-balance {
+    gap: 24px;
+    padding: 22px 18px;
+    border-radius: 15px;
+  }
+
+  .assets-total > strong {
+    margin-top: 20px;
+    font-size: 32px;
+  }
+
+  .assets-currencies,
+  .rate-grid {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .assets-currencies div {
+    height: 52px;
+    font-size: 16px;
+  }
+
+  .rate-card {
+    padding: 15px;
+    border-radius: 15px;
+  }
+}

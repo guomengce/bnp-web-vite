@@ -1,0 +1,97 @@
+.login-panel {
+  width: min(100% - 40px, 568px);
+  margin: 91px auto 42px;
+  color: #44454d;
+}
+
+.login-panel h1 {
+  margin-bottom: 26px;
+  color: #834543;
+  font-size: 30px;
+  text-align: center;
+}
+
+.login-form {
+  display: grid;
+  gap: 18px;
+}
+
+.login-field {
+  position: relative;
+  display: grid;
+  gap: 4px;
+}
+
+.login-field input {
+  height: 37px;
+  padding: 0 42px 0 14px;
+  border-radius: 7px;
+  background: #d8d9da;
+  outline: 2px solid transparent;
+}
+
+.login-field input:focus {
+  outline-color: rgb(157 39 43 / 34%);
+}
+
+.password-toggle {
+  position: absolute;
+  right: 7px;
+  bottom: 5px;
+  display: grid;
+  width: 27px;
+  height: 27px;
+  place-items: center;
+  color: #68696d;
+}
+
+.password-toggle svg {
+  width: 19px;
+}
+
+.primary-button {
+  height: 36px;
+  margin-top: 17px;
+  border-radius: 999px;
+  color: #fff;
+  background: var(--portal-red);
+  font-weight: 700;
+}
+
+.form-error {
+  color: #b42318;
+  font-size: 14px;
+}
+
+.login-links {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  margin: 105px -114px 0;
+  color: #555761;
+}
+
+.login-links span {
+  margin-left: 8px;
+}
+
+@media (width <= 760px) {
+  .login-panel {
+    width: min(100% - 40px, 440px);
+    margin: 48px auto 28px;
+  }
+
+  .login-field input,
+  .primary-button {
+    height: 44px;
+  }
+
+  .login-links {
+    display: grid;
+    justify-content: center;
+    gap: 14px;
+    margin: 55px 0 28px;
+    font-size: 14px;
+    text-align: center;
+  }
+}
